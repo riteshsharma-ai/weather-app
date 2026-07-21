@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A complete, modern Weather Intelligence application featuring dynamic meteorological insights, 7-day forecasts, and AI-powered travel & outfit planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
